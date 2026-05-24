@@ -35,7 +35,7 @@ registerServer("runPostFix", "post server-side selector arguments", 105)
 fun registerServer(name: String, description: String, build: Int) {
     tasks.register<RunServer>(name) {
         this.description = description
-        this.debug = true
+        //this.debug = true
         this.javaLauncher = javaToolchains.launcherFor {
             languageVersion = JavaLanguageVersion.of(21)
             vendor = JvmVendorSpec.JETBRAINS
